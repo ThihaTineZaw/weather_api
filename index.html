@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- custom css  -->
+    <link rel="stylesheet" href="./style.css" type="text/css" />
+    <!-- bootstrap link -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <title>Weather Forecast</title>
+  </head>
+  <body class="bg-dark">
+    <div class="container mt-5">
+      <div class="col-10 offset-1">
+        <div class=" card-customs">
+        <div class="card-header">
+          <form action="">
+            <input
+              type="text"
+              class="form-control"
+              id="city"
+              name="city"
+              placeholder="Search with city name ..."
+            />
+          </form>
+        </div>
+        <div class="card-body">
+          <div class="row">
+            <div class="col col-12 col-md-6 p-4">
+             
+              <h1 class="text-capitalize fw-bold mb-5 cityname"></h1>
+              
+              <div class="mt-2">
+                <p class="fs-5 fw-bold tempdata"></p>
+                <p class="fw-bold winddata"></p>
+                <p class="fw-bold humiditydata"></p>
+                <p class="fw-bold sealeveldata"></p>
+              </div>
+            </div>
+            <div class="col col-12 col-md-6 p-4">
+              <div class="text-center">
+                <img src="" class="icon w-25" alt="" />
+               <div>
+                <span class="fw-bold main"></span>
+               </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      <div class="card-footer footers">
+  <div class="row g-2" id="forecast_section">
+     
+  </div>
+</div>
+
+
+      </div>
+      </div>
+    </div>
+
+    <!-- custom js  -->
+    <script src="./app.js"></script>
+    <!-- bootstrap js  -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
